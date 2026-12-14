@@ -1,6 +1,6 @@
 # SMS_PCB_SLOT1-2_2GAL_DIP
 
-> **Fork note:** this fork adds a variant for **27C4001 / 27C040 EPROMs** — see [`GERBER_27C4001/`](GERBER_27C4001/). Original design by ICHIGO: https://github.com/ichigobankai/SMS_PCB_SLOT1-2_2GAL_DIP
+> **Fork note:** this fork adds a variant for **27C4001 / 27C040 EPROMs** — see [`GERBER_27C4001/`](GERBER_27C4001/) for new boards, or [`MOD_27C4001/`](MOD_27C4001/) for a tutorial on reworking an original board. Original design by ICHIGO: https://github.com/ichigobankai/SMS_PCB_SLOT1-2_2GAL_DIP
 SEGA Master System repro PCB, handling SLOT 1 &amp; 2, using 2x GAL in DIP package
 
 An <strong>easy-to-solder</strong> SEGA Master System PCB (DIP format),<br>

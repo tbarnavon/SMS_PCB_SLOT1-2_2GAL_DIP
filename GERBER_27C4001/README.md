@@ -4,6 +4,8 @@ Modified Gerbers of the original board so it takes a **ST M27C4001 (or any JEDEC
 
 > Edited directly at the Gerber level (no Eagle source in the original repo). Not yet fabricated/tested — check the files in a Gerber viewer before ordering.
 
+Already have original boards? See the rework tutorial: [`../MOD_27C4001/`](../MOD_27C4001/).
+
 ## Why
 The two chips only differ on two pins:
 
